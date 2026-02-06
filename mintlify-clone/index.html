@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mintlify - Beautiful Documentation</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav>
+        <div class="container nav-container">
+            <div class="logo">
+                <img src="https://mintlify.com/logo/mintlify-logo-dark.svg" alt="Mintlify" style="height: 24px;">
+                <!-- Fallback if image fails: <span style="font-weight: 700; font-size: 20px;">Mintlify</span> -->
+            </div>
+            <div class="nav-links">
+                <a href="#">Product</a>
+                <a href="#">Pricing</a>
+                <a href="#">Customers</a>
+                <a href="#">Blog</a>
+                <a href="#">Changelog</a>
+            </div>
+            <div class="nav-buttons">
+                <a href="#" class="btn-text">Sign In</a>
+                <a href="#" class="btn-primary">Start for free</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero -->
+    <header class="hero">
+        <div class="container hero-content">
+            <div class="hero-text">
+                <span class="badge">New: AI Chat for your docs &rarr;</span>
+                <h1>Documentation that <br> <span class="highlight">users love</span></h1>
+                <p class="hero-sub">The documentation platform that converts users. <br> Beautiful, performant, and easy to maintain.</p>
+                
+                <div class="email-signup">
+                    <input type="email" placeholder="Enter your email...">
+                    <button class="btn-primary">Start for free</button>
+                </div>
+                <p class="micro-copy">No credit card required</p>
+            </div>
+            <div class="hero-image">
+                <img src="https://www.mintlify.com/hero/hero-image-light.svg" alt="Documentation Preview">
+            </div>
+        </div>
+    </header>
+
+    <!-- Trusted By -->
+    <section class="trusted">
+        <div class="container">
+            <p>Powering documentation for world-class startups</p>
+            <div class="logos">
+                <img src="https://mintlify.com/_next/image?url=%2Fcustomers%2Fperplexity.png&w=1080&q=75" alt="Perplexity">
+                <img src="https://mintlify.com/_next/image?url=%2Fcustomers%2Flaravel.png&w=1080&q=75" alt="Laravel">
+                <img src="https://mintlify.com/_next/image?url=%2Fcustomers%2Freplit.png&w=1080&q=75" alt="Replit">
+                <img src="https://mintlify.com/_next/image?url=%2Fcustomers%2Fanthropic.png&w=1080&q=75" alt="Anthropic">
+                <img src="https://mintlify.com/_next/image?url=%2Fcustomers%2Fcursor.png&w=1080&q=75" alt="Cursor">
+            </div>
+        </div>
+    </section>
+
+    <!-- Documentation Preview Section -->
+    <section class="doc-preview-wrapper">
+        <div class="container">
+            <div class="section-header center">
+                <h2>Built for experience</h2>
+                <p>Give your users the best reading experience possible.</p>
+            </div>
+            
+            <div class="doc-window">
+                <!-- Sidebar -->
+                <div class="doc-sidebar">
+                    <div class="doc-item active">Introduction</div>
+                    <div class="doc-item">Quickstart</div>
+                    <div class="doc-item">Development</div>
+                    <div class="doc-group">API Reference</div>
+                    <div class="doc-item -indent">Authentication</div>
+                    <div class="doc-item -indent">Endpoints</div>
+                    <div class="doc-item">SDKs</div>
+                </div>
+                
+                <!-- Main Content -->
+                <div class="doc-main">
+                    <h3>Welcome to Mintlify</h3>
+                    <p class="doc-text">Get started with the world's most beautiful documentation platform.</p>
+                    
+                    <div class="doc-cards">
+                        <div class="doc-card">
+                            <div class="icon">🚀</div>
+                            <h4>Quickstart</h4>
+                            <p>Get started in less than 5 minutes.</p>
+                        </div>
+                        <div class="doc-card">
+                            <div class="icon">🎨</div>
+                            <h4>Customization</h4>
+                            <p>Make it yours with custom themes.</p>
+                        </div>
+                        <div class="doc-card">
+                            <div class="icon">📦</div>
+                            <h4>Components</h4>
+                            <p>Use pre-built components for your docs.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Highlights -->
+    <section class="features">
+        <div class="container">
+            <!-- Feature 1 -->
+            <div class="feature-row">
+                <div class="feature-text">
+                    <h3>Designed to convert</h3>
+                    <p>Optimized for engagement and conversion. Your documentation is your most important sales tool.</p>
+                    <ul class="feature-list">
+                        <li>Fast page loads</li>
+                        <li>SEO optimized</li>
+                        <li>Mobile responsive</li>
+                    </ul>
+                </div>
+                <div class="feature-img">
+                   <div class="fake-ui" style="background: #eef2ff;">
+                        <!-- Abstract representation of UI -->
+                        <div class="ui-bar"></div>
+                        <div class="ui-content"></div>
+                        <div class="ui-content" style="width: 80%"></div>
+                   </div>
+                </div>
+            </div>
+
+            <!-- Feature 2 -->
+            <div class="feature-row reverse">
+                <div class="feature-text">
+                    <h3>Easy to maintain</h3>
+                    <p>Write in MDX, commit to Git. We handle the rest. Updating your docs is as easy as pushing code.</p>
+                    <ul class="feature-list">
+                        <li>Git-based workflow</li>
+                        <li>Automatic deployments</li>
+                        <li>Branch previews</li>
+                    </ul>
+                </div>
+                <div class="feature-img">
+                    <div class="fake-ui" style="background: #eff6ff;">
+                         <div class="code-block">
+                             <div class="code-line"><span class="pink">import</span> { Meta } <span class="pink">from</span> 'mintlify';</div>
+                             <div class="code-line"> </div>
+                             <div class="code-line">&lt;<span class="blue">Meta</span> title="Quickstart" /&gt;</div>
+                             <div class="code-line"> </div>
+                             <div class="code-line"># Welcome</div>
+                         </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Intelligent Assistant -->
+    <section class="ai-section">
+        <div class="container">
+            <div class="section-header center">
+                <span class="tag">New Feature</span>
+                <h2>Intelligent Assistant</h2>
+                <p>Let AI answer your users' questions instantly.</p>
+            </div>
+            <div class="ai-preview">
+                <div class="chat-bubble user">How do I get an API key?</div>
+                <div class="chat-bubble bot">
+                    <div class="bot-icon">✨</div>
+                    <div class="bot-text">You can generate an API key in your dashboard under Settings > API Keys. Make sure to save it safely!</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Enterprise -->
+    <section class="enterprise">
+        <div class="container">
+            <div class="enterprise-box">
+                <h2>Enterprise Ready</h2>
+                <p>Security and control for large teams.</p>
+                <div class="ent-grid">
+                    <div class="ent-item">
+                        <h4>SSO</h4>
+                        <p>SAML and OIDC support</p>
+                    </div>
+                    <div class="ent-item">
+                        <h4>Auditing</h4>
+                        <p>Detailed access logs</p>
+                    </div>
+                    <div class="ent-item">
+                        <h4>RBAC</h4>
+                        <p>Granular permissions</p>
+                    </div>
+                    <div class="ent-item">
+                        <h4>SLA</h4>
+                        <p>99.9% uptime guarantee</p>
+                    </div>
+                </div>
+                <button class="btn-secondary">Contact Sales</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Case Studies -->
+    <section class="stories">
+        <div class="container">
+             <div class="section-header">
+                <h2>Customer Stories</h2>
+            </div>
+            <div class="story-grid">
+                <div class="story-card">
+                    <div class="story-logo">ANTHROPIC</div>
+                    <p>"Mintlify allowed us to focus on building our product while ensuring our documentation remained top-notch."</p>
+                    <div class="story-author">Top Developer</div>
+                </div>
+                <div class="story-card">
+                    <div class="story-logo">RESEND</div>
+                    <p>"The best documentation platform we've ever used. Simple, fast, and beautiful."</p>
+                    <div class="story-author">Engineering Lead</div>
+                </div>
+                <div class="story-card">
+                    <div class="story-logo">CURSOR</div>
+                    <p>"Our users love the new docs. Conversion rates have increased significantly since switching."</p>
+                    <div class="story-author">Product Manager</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Final CTA -->
+    <section class="final-cta">
+        <div class="container">
+            <h2>Build documentation <br> users love</h2>
+            <div class="cta-group">
+                <a href="#" class="btn-primary big">Start for free</a>
+                <a href="#" class="btn-secondary big">Talk to sales</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container footer-content">
+            <div class="footer-brand">
+                <h4>Mintlify</h4>
+                <p>&copy; 2024 Mintlify, Inc.</p>
+                <div class="socials">
+                    <a href="#">Twitter</a>
+                    <a href="#">GitHub</a>
+                    <a href="#">LinkedIn</a>
+                </div>
+            </div>
+            <div class="footer-links">
+                <div class="col">
+                    <h5>Product</h5>
+                    <a href="#">Features</a>
+                    <a href="#">Pricing</a>
+                    <a href="#">Enterprise</a>
+                </div>
+                <div class="col">
+                    <h5>Resources</h5>
+                    <a href="#">Blog</a>
+                    <a href="#">Community</a>
+                    <a href="#">Help Center</a>
+                </div>
+                <div class="col">
+                    <h5>Company</h5>
+                    <a href="#">About</a>
+                    <a href="#">Careers</a>
+                    <a href="#">Legal</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
